@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "name": "سالن زیبایی نسترن",
+    "image": "/images/salon1.jpg",
+    "city": "تهران",
+    "isPopular": true,
+    "address": "تهران، خیابان ولیعصر، پلاک ۲۳",
+    "phone": "021-12345678",
+    "servicesWithPrices": [
+      { "name": "کوتاهی مو", "price": 150000 },
+      { "name": "رنگ مو", "price": 250000 },
+      { "name": "پاکسازی پوست", "price": 180000 }
+    ],
+    "services": ["مو", "پوست"]
+  },
+  {
+    "id": 2,
+    "name": "سالن گیسو",
+    "image": "/images/salon2.jpg",
+    "city": "اصفهان",
+    "isPopular": false,
+    "address": "اصفهان، خیابان چهارباغ بالا، پلاک ۹۵",
+    "phone": "031-87654321",
+    "servicesWithPrices": [
+      { "name": "ناخن کار", "price": 200000 },
+      { "name": "ترمیم ناخن", "price": 160000 }
+    ],
+    "services": ["ناخن"]
+  },
+  {
+    "id": 3,
+    "name": "سالن بهشت",
+    "image": "/images/salon3.jpg",
+    "city": "شیراز",
+    "isPopular": true,
+    "address": "شیراز، بلوار آزادی، مجتمع بهار",
+    "phone": "071-33334444",
+    "servicesWithPrices": [
+      { "name": "ماساژ صورت", "price": 220000 },
+      { "name": "آرایش کامل", "price": 300000 }
+    ],
+    "services": ["پوست", "ماساژ"]
+  }
+]
